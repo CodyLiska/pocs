@@ -1,0 +1,34 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build and coverage
+dist/
+build/
+coverage/
+# Environment files
+.env
+.env.*
+!.env.example
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Local files
+*.local
+*.tmp
+*.swp
+# Project-specific
+sync.ffs_db
+# JavaScript Project .gitignore
+.pnp
+.pnp.js
+.eslintcache
+.env.local

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 2rem;
+      }
+      input,
+      button {
+        display: block;
+        margin: 0.5rem 0;
+        padding: 0.5rem;
+        width: 300px;
+      }
+      #result {
+        margin-top: 1rem;
+        color: green;
+      }
+      #error {
+        margin-top: 1rem;
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Login</h1>
+    <form id="loginForm">
+      <input id="email" type="email" placeholder="Email" required />
+      <input id="password" type="password" placeholder="Password" required />
+      <button type="submit">Log In</button>
+    </form>
+
+    <div id="result"></div>
+    <div id="error"></div>
+
+    <script src="/js/login.js"></script>
+  </body>
+</html>

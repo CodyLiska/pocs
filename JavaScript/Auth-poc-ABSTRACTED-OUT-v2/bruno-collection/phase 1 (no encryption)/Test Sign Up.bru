@@ -1,0 +1,22 @@
+meta {
+  name: Test Sign Up
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:3000/signup
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  username: alice
+  password: secret
+}
+
+docs {
+  # Successful Test
+  - Sign Up = "Signed up!"
+}

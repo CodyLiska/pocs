@@ -1,0 +1,27 @@
+meta {
+  name: Test Sign Up
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:3000/signup
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "username": "Bruno",
+    "password": "hunter2"
+  }
+}
+
+docs {
+  # Successful Test
+  - Sign Up = "Signed up with hash!"
+}

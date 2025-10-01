@@ -1,0 +1,22 @@
+meta {
+  name: Test Login
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:3000/login
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  username: alice
+  password: secret
+}
+
+docs {
+  # Successful Test
+  - Login = "Logged in!"
+}

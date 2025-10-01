@@ -1,0 +1,28 @@
+meta {
+  name: Test Login
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:3000/login
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "email": "example@example.com",
+    "password": "hunter2"
+  }
+}
+
+docs {
+  # Successful Test
+  > uses the `users.json` file to validate username and passwords are valid
+  - Login = "Logged in!"
+}

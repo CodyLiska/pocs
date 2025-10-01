@@ -1,0 +1,27 @@
+meta {
+  name: Bad Test Login
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:3000/auth/login
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "email": "Bruno",
+    "password": "badpassword"
+  }
+}
+
+docs {
+  # Successful Test (expected to fail)
+  - Login = "Login failed"
+}

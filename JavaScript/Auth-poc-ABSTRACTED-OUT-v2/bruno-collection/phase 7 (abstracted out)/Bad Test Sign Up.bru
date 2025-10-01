@@ -1,0 +1,29 @@
+meta {
+  name: Bad Test Sign Up
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:3000/auth/signup
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "email": "note@example.com",
+    "password": "hunter2"
+  }
+}
+
+docs {
+  # Successful Test
+  >- **MUST BE RAN FIRST TO CREATE USERS.JSON**
+  >- creates a users.json file with the username and hashed password
+  - Sign Up = "Signed up with hash!"
+}
