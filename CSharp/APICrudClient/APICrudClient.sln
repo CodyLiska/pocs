@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33829.357
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APICrudClient", "APICrudClient.csproj", "{4C2AF01C-786E-48EA-99B1-F3456EAD1AD3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4C2AF01C-786E-48EA-99B1-F3456EAD1AD3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C2AF01C-786E-48EA-99B1-F3456EAD1AD3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C2AF01C-786E-48EA-99B1-F3456EAD1AD3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C2AF01C-786E-48EA-99B1-F3456EAD1AD3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8CFBB9BD-3D6A-4EF6-956E-8184D3BF4893}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,13 @@
+# PowerShell related ignores
+*.ps1~
+*.bak
+*.log
+
+# FreeFileSync database
+sync.ffs_db
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
